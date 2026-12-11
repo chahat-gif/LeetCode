@@ -14,6 +14,7 @@ My Data Structures and Algorithms journey using C++ on LeetCode.
 | [0485-max-consecutive-ones](https://github.com/chahat-gif/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/chahat-gif/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/chahat-gif/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0969-pancake-sorting](https://github.com/chahat-gif/LeetCode/tree/master/0969-pancake-sorting) |
 | [1004-max-consecutive-ones-iii](https://github.com/chahat-gif/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/chahat-gif/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/chahat-gif/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -69,11 +70,13 @@ My Data Structures and Algorithms journey using C++ on LeetCode.
 | [0234-palindrome-linked-list](https://github.com/chahat-gif/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chahat-gif/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/chahat-gif/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [0969-pancake-sorting](https://github.com/chahat-gif/LeetCode/tree/master/0969-pancake-sorting) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/chahat-gif/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chahat-gif/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0969-pancake-sorting](https://github.com/chahat-gif/LeetCode/tree/master/0969-pancake-sorting) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -138,4 +141,8 @@ My Data Structures and Algorithms journey using C++ on LeetCode.
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/chahat-gif/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Greedy
+|  |
+| ------- |
+| [0969-pancake-sorting](https://github.com/chahat-gif/LeetCode/tree/master/0969-pancake-sorting) |
 <!---LeetCode Topics End-->
